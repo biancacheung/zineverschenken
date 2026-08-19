@@ -1,17 +1,9 @@
-function myFunction(){
-  let x = document.getElementById("about")
-  let plus = document.getElementById("plus")
-  let minus = document.getElementById("minus")
+const aboutToggle = document.getElementById("about-toggle");
+const about = document.getElementById("about");
 
+aboutToggle.addEventListener("click", () => {
+  const isOpen = aboutToggle.classList.toggle("is-open");
 
-
-if(x.classList.contains("hidden")) {
-  x.classList.remove("hidden")
-  minus.classList.remove("hidden")
-  plus.classList.add("hidden")
-} else {
-  x.classList.add("hidden")
-  plus.classList.remove("hidden")
-  minus.classList.add("hidden")
-}
-}
+  about.classList.toggle("hidden", !isOpen);
+  aboutToggle.setAttribute("aria-expanded", isOpen);
+});

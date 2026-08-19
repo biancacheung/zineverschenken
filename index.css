@@ -111,25 +111,48 @@ select {
 }
 
 .about-toggle button {
-  width: 7%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 24px;
+  height: 24px;
+
   padding: 0;
   margin: 0;
-  border: 0;
-  background: transparent;
+
+  border: 2px solid black;
+  border-radius: 50%;
+
+  background-color: white;
+  color: black;
+
   cursor: pointer;
+
+  -webkit-tap-highlight-color: transparent;
+}
+
+.about-toggle button.is-open {
+  background-color: black;
+  color: white;
 }
 
 .toggle-icon {
-  display: block;
-  width: 24px;
-  height: 24px;
-  border: 2px solid black;
-  border-radius: 9999px;
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
 }
 
-.about-toggle button:hover .toggle-icon {
-  background-color: black;
-  color: white;
+.minus-icon {
+  display: none;
+}
+
+.about-toggle button.is-open .plus-icon {
+  display: none;
+}
+
+.about-toggle button.is-open .minus-icon {
+  display: block;
 }
 
 /* =================================

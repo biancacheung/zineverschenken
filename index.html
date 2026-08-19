@@ -1,20 +1,6 @@
 <!doctype html>
 <html>
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-VKWZSK53BR"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-
-      gtag("config", "G-VKWZSK53BR");
-    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="index.css" />
@@ -30,13 +16,14 @@
 
         <div class="about-toggle">
           <button
+            id="about-toggle"
             type="button"
-            onclick="myFunction()"
             aria-label="Toggle about section"
+            aria-expanded="false"
+            aria-controls="about"
           >
             <svg
-              id="plus"
-              class="toggle-icon"
+              class="toggle-icon plus-icon"
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
               viewBox="0 0 24 24"
@@ -52,8 +39,7 @@
             </svg>
 
             <svg
-              id="minus"
-              class="toggle-icon hidden"
+              class="toggle-icon minus-icon"
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
               viewBox="0 0 24 24"
@@ -138,6 +124,5 @@
     </div>
 
     <script src="index.js"></script>
-    <script src="./script.js"></script>
   </body>
 </html>
