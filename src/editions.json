@@ -1,0 +1,1921 @@
+[
+  {
+    "id": "6740eb9ed852903a5f1bbfc4",
+    "title": "#27  | october 2024 | forest",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "66a0ec597e8fac344cfefa81",
+        "name": "Jye",
+        "email": "jye.art.studio@gmail.com",
+        "createdAt": "2024-07-24T11:58:18.130Z",
+        "updatedAt": "2024-07-24T11:58:22.750Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      }
+    ],
+    "publishedDate": "2024-10-31T04:00:00.000Z",
+    "zineIssue": {
+      "id": "6740eb6bd852903a5f1bbfb2",
+      "issueName": "27",
+      "filename": "edition27_october_2024-27 october.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 1853643,
+      "createdAt": "2024-11-22T20:36:59.075Z",
+      "updatedAt": "2024-11-22T20:36:59.075Z",
+      "url": "editions/edition27_october_2024-27 october.pdf"
+    },
+    "coverImage": {
+      "id": "6740eb7fd852903a5f1bbfbb",
+      "imageName": "27 cover",
+      "filename": "27 october-cover.png",
+      "mimeType": "image/png",
+      "filesize": 857287,
+      "width": 1062,
+      "height": 1268,
+      "createdAt": "2024-11-22T20:37:19.083Z",
+      "updatedAt": "2024-11-22T20:37:19.083Z",
+      "url": "img/27 october-cover.png"
+    },
+    "content": "I hope you are all making the most of this lovely mild and dry autumn. Its the time to get into the favourite German pastimes, hiking, biking outdoor exploring in this months’s theme - forests.\nAs you reflect back on the month and try not to get too gloomy about the beginning of the darker months have you taken some time to admire our surrounding forests. A friend once told me that if she is ever having a tough time, a walk in the forest always brings her back to her centre. And I have taken that onboard to my own self care.",
+    "status": "published",
+    "createdAt": "2024-11-22T20:37:50.687Z",
+    "updatedAt": "2024-11-22T20:37:50.687Z"
+  },
+  {
+    "id": "6717968ad852903a5f1ba968",
+    "title": "#26  | september 2024 | weather",
+    "artists": [
+      {
+        "id": "6717956bd852903a5f1ba904",
+        "name": "Alexandra Zysset",
+        "email": "alexandra.zysset1@gmail.com",
+        "createdAt": "2024-10-22T12:07:08.873Z",
+        "updatedAt": "2024-10-22T12:07:08.873Z"
+      },
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "66bf3fe409b894b27e9f592d",
+        "name": "Irina Dragoste",
+        "email": "irinadragoste@gmail.com",
+        "createdAt": "2024-08-16T12:02:45.303Z",
+        "updatedAt": "2024-08-16T12:02:45.303Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      }
+    ],
+    "publishedDate": "2024-09-25T22:00:00.000Z",
+    "zineIssue": {
+      "id": "6724a48ed852903a5f1bb671",
+      "issueName": "26",
+      "filename": "edition26_september_2024-26 september-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 2110722,
+      "createdAt": "2024-11-01T09:51:10.182Z",
+      "updatedAt": "2024-11-01T09:51:10.182Z",
+      "url": "editions/edition26_september_2024-26 september-1.pdf"
+    },
+    "coverImage": {
+      "id": "6717963fd852903a5f1ba95f",
+      "imageName": "26",
+      "filename": "26 september-cover.png",
+      "mimeType": "image/png",
+      "filesize": 1918124,
+      "width": 1533,
+      "height": 1832,
+      "createdAt": "2024-10-22T12:10:39.174Z",
+      "updatedAt": "2024-10-22T12:10:39.174Z",
+      "url": "img/26 september-cover.png"
+    },
+    "content": "Welcome back readers,\nAs we welcome the beginning of a new season, we can’t help but use this month’s theme to discuss one of Berlin’s favourite topics, weather.\nThe city and its dwellers seem to have a love/hate relationship with its extreme conditions and no-one is exempt from a telling a tale of a moment when Berlin’s weather got the better of us.\nWhich I think is humbling really. A city of 4.something million people, we can all share in this connection of funny, unforgettable or just downright miserable stories that bind us together as Berliners.\nSo this month, why don’t you find a moment to use weather as a conversation starter. Ask someone, a friend, loved one or even a stranger you would like to start up a conversation with about one of their Berlin weather memories, let’s continue to build our connections to the city together.",
+    "status": "published",
+    "createdAt": "2024-10-22T12:11:54.703Z",
+    "updatedAt": "2024-11-01T09:51:12.231Z"
+  },
+  {
+    "id": "66f67fafd852903a5f1ba084",
+    "title": "#25  | august 2024 | magic",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2024-08-26T22:00:00.000Z",
+    "zineIssue": {
+      "id": "6776b86cd852903a5f1bcfb4",
+      "issueName": "New 25",
+      "filename": "edition25_august_2024-25 august-2.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3893382,
+      "createdAt": "2025-01-02T16:01:48.585Z",
+      "updatedAt": "2025-01-02T16:01:48.585Z",
+      "url": "editions/edition25_august_2024-25 august-2.pdf"
+    },
+    "coverImage": {
+      "id": "66f67f92d852903a5f1ba07b",
+      "imageName": "Cover 25",
+      "filename": "25 august_cover 02.png",
+      "mimeType": "image/png",
+      "filesize": 527924,
+      "width": 1051,
+      "height": 1255,
+      "createdAt": "2024-09-27T09:49:06.480Z",
+      "updatedAt": "2024-09-27T09:49:06.480Z",
+      "url": "img/25 august_cover 02.png"
+    },
+    "content": "Welcome back readers. As summer is drawing to a close, aren’t we all feeling retrospective once again?\nI cannot speak for everyone, but I have noticed a few more clouds on the horizon during this summer than the previous one. For many, this year has been a difficult one and even during the brightest sunny days, the community found themselves discussing some rather tough topics. This left us feeling rather pessimistic and at times, helpless in the broader scheme of what lies ahead.\nOften, I felt the weight of the world on my shoulders. I’ve slept with my jaw clenched with worry, or not sleeping at all, with the burdens that 2024 have put upon us. But fear not, dear readers, the descent is only for us to come back up stronger. This is how I have connected to month’s theme, magic. ",
+    "status": "published",
+    "createdAt": "2024-09-27T09:49:35.581Z",
+    "updatedAt": "2025-01-02T16:01:51.498Z"
+  },
+  {
+    "id": "66bf413d09b894b27e9f5975",
+    "title": "#24  | july 2024 | language",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "66bf3fe409b894b27e9f592d",
+        "name": "Irina Dragoste",
+        "email": "irinadragoste@gmail.com",
+        "createdAt": "2024-08-16T12:02:45.303Z",
+        "updatedAt": "2024-08-16T12:02:45.303Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2024-07-29T22:00:00.000Z",
+    "zineIssue": {
+      "id": "66bf403109b894b27e9f595f",
+      "issueName": "23 june",
+      "filename": "edition24_july_2024-23 june.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 4474166,
+      "createdAt": "2024-08-16T12:04:01.503Z",
+      "updatedAt": "2024-08-16T12:04:01.503Z",
+      "url": "editions/edition24_july_2024-23 june.pdf"
+    },
+    "coverImage": {
+      "id": "66bf410509b894b27e9f596c",
+      "imageName": "23 cover",
+      "filename": "23 june_cover.png",
+      "mimeType": "image/png",
+      "filesize": 1899270,
+      "width": 1146,
+      "height": 1374,
+      "createdAt": "2024-08-16T12:07:33.728Z",
+      "updatedAt": "2024-08-16T12:07:33.728Z",
+      "url": "img/23 june_cover.png"
+    },
+    "content": "Naa? Was geht? Let’s dive into how language shapes us in this month’s edition of Zine Verschenken.\nDid you know that over half of the world’s population is bilingual? Learning a new language isn’t just about vocabulary; it’s like adopting a new personality. While that might not be entirely true, language certainly shifts your perspective. It’s a chance to explore a different culture, complete with its own quirks and expressions.",
+    "status": "published",
+    "createdAt": "2024-08-16T12:08:29.142Z",
+    "updatedAt": "2024-08-16T12:08:29.142Z"
+  },
+  {
+    "id": "66a0ecb27e8fac344cfefadb",
+    "title": "#23  | june 2024 | urban silence",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "66a0ec597e8fac344cfefa81",
+        "name": "Jye",
+        "email": "jye.art.studio@gmail.com",
+        "createdAt": "2024-07-24T11:58:18.130Z",
+        "updatedAt": "2024-07-24T11:58:22.750Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2024-06-25T22:00:00.000Z",
+    "zineIssue": {
+      "id": "66a0eead7e8fac344cfefb2b",
+      "filename": "edition23_june_2024_23 june_web-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 2286402,
+      "createdAt": "2024-07-24T12:08:13.699Z",
+      "updatedAt": "2024-07-24T12:08:13.699Z",
+      "url": "editions/edition23_june_2024_23 june_web-1.pdf"
+    },
+    "coverImage": {
+      "id": "66a0f2c47e8fac344cfefb57",
+      "imageName": "23 cover",
+      "filename": "23 june-1.png",
+      "mimeType": "image/png",
+      "filesize": 2852958,
+      "width": 1434,
+      "height": 1710,
+      "createdAt": "2024-07-24T12:25:40.425Z",
+      "updatedAt": "2024-07-24T12:25:40.425Z",
+      "url": "img/23 june-1.png"
+    },
+    "content": "Welcome readers, to our special annual edition of Zine Verschenken in collaboration with 48 Stunden Neukölln.\nIf you are new here, we are Zine Verschenken, a Berlin-based, non-profit, FLINTA zine collective. Our story started some 22 issues ago. We the creatives believed that giving back to our community was something of value, something to treasure and something that makes Berlin feel alive. So here we are, for you, for us and for Berlin. A small piece of this puzzle of a city, where you can still appreciate some of the quirks reminiscent of the 80’s punk, political city that it once was. Which brings us to this year’s theme, Urban Silence.",
+    "status": "published",
+    "createdAt": "2024-07-24T11:59:46.752Z",
+    "updatedAt": "2024-07-24T12:26:58.938Z"
+  },
+  {
+    "id": "66a0eba47e8fac344cfefa42",
+    "title": "#22 | may 2024 | daydreaming",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2024-05-22T22:00:00.000Z",
+    "zineIssue": {
+      "id": "66a0eb597e8fac344cfefa30",
+      "issueName": "#22 | may 2024 | daydreaming",
+      "filename": "edition22_may_2024-22 may.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3050134,
+      "createdAt": "2024-07-24T11:54:01.331Z",
+      "updatedAt": "2024-07-24T11:54:01.331Z",
+      "url": "editions/edition22_may_2024-22 may.pdf"
+    },
+    "coverImage": {
+      "id": "66a0eb807e8fac344cfefa39",
+      "imageName": "#22 | may 2024 | daydreaming",
+      "filename": "22 may.png",
+      "mimeType": "image/png",
+      "filesize": 956189,
+      "width": 1440,
+      "height": 1721,
+      "createdAt": "2024-07-24T11:54:40.835Z",
+      "updatedAt": "2024-07-24T11:54:40.835Z",
+      "url": "img/22 may.png"
+    },
+    "content": "Dreaming is the unrestricted access of thoughts. Whether day or night, our minds are constantly fluttering. As humans, we often forget we are primal creatures (yes, dogs can dream too). A lot of human civilisation today is still relatively new. Ways of being, thinking and acting are always changing as we evolve, adapt and grow. Who is to say what is right or wrong? We have only learned from the people before us – our family, friends, colleagues and strangers from our collective encounters of life. Dreaming is that moment to decompress this noise, and there are different ways of dreaming.",
+    "status": "published",
+    "createdAt": "2024-07-24T11:55:16.291Z",
+    "updatedAt": "2024-07-24T11:55:16.291Z"
+  },
+  {
+    "id": "6649eb837e8fac344cfeccb1",
+    "title": "#21  | april 2024 | therapy",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2024-05-18T22:00:00.000Z",
+    "zineIssue": {
+      "id": "6649eb637e8fac344cfecc9f",
+      "issueName": "#21  | april 2024 | therapy",
+      "filename": "edition21_april_2024-21 april.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3766084,
+      "createdAt": "2024-05-19T12:06:59.819Z",
+      "updatedAt": "2024-05-19T12:06:59.819Z",
+      "url": "editions/edition21_april_2024-21 april.pdf"
+    },
+    "coverImage": {
+      "id": "6649eb767e8fac344cfecca8",
+      "imageName": "21 cover",
+      "filename": "21 april_cover.png",
+      "mimeType": "image/png",
+      "filesize": 895215,
+      "width": 1433,
+      "height": 1728,
+      "createdAt": "2024-05-19T12:07:18.041Z",
+      "updatedAt": "2024-05-19T12:07:18.041Z",
+      "url": "img/21 april_cover.png"
+    },
+    "content": "Welcome to our latest edition, where we explore the diverse world of therapy. In today’s society, mental health awareness is increasingly important, and the concept of therapy goes beyond its traditional boundaries. It includes a range of approaches aimed at healing, personal growth, and self-discovery.\nTherapy is not only about addressing mental illness; it’s also about nurturing our emotional well-being, exploring our innermost thoughts, and developing resilience in the face of life’s challenges. From cognitive behavioral therapy to art therapy, from mindfulness practices to somatic experiencing, there are many paths to healing, each offering unique benefits and insights.\nWhether you’re considering therapy for the first time, going through your own healing process, or simply curious about the field, we invite you to join us on this exploration. Let’s celebrate the courage it takes to seek support, the resilience it takes to confront our inner demons, and the profound transformations that can arise from the therapeutic journey.",
+    "status": "published",
+    "createdAt": "2024-05-19T12:07:31.182Z",
+    "updatedAt": "2024-05-19T12:07:31.182Z"
+  },
+  {
+    "id": "6609b844d3fe60317d8b37e5",
+    "title": "#20  | march 2024 | a room of one’s own",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2024-03-24T23:00:00.000Z",
+    "zineIssue": {
+      "id": "6643cab67e8fac344cfec8d2",
+      "issueName": "20 march",
+      "filename": "edition20_march_2024-20 march-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 1787508,
+      "createdAt": "2024-05-14T20:33:59.015Z",
+      "updatedAt": "2024-05-14T20:33:59.015Z",
+      "url": "editions/edition20_march_2024-20 march-1.pdf"
+    },
+    "coverImage": {
+      "id": "6609b82cd3fe60317d8b37a6",
+      "imageName": "20",
+      "filename": "20 march_cover.png",
+      "mimeType": "image/png",
+      "filesize": 771480,
+      "width": 1433,
+      "height": 1718,
+      "createdAt": "2024-03-31T19:23:24.190Z",
+      "updatedAt": "2024-03-31T19:23:24.190Z",
+      "url": "img/20 march_cover.png"
+    },
+    "content": "In a busy city like Berlin, we are often overlapping each other without awareness. Our trains are infrequent enough that we need to squish in against others rather than wait for the next one. The supermarket queues are so long they block the aisles for those still shopping. And rarely do I find myself completely alone anywhere. This was not the case in Berlin 10 years ago. I never craved for that extra inch to put an invisible layer between me and the next person on my travel to work, never silently begged the staff stacking tomatoes to open the second cash register and I did not feel observed in every moment of my day. Our theme this month is a room of one’s own. And to me this means space.",
+    "status": "published",
+    "createdAt": "2024-03-31T19:23:48.626Z",
+    "updatedAt": "2024-05-14T20:34:05.434Z"
+  },
+  {
+    "id": "6604375dd3fe60317d8b34d2",
+    "title": "#19  | february 2024 | the berlin fantasy",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      }
+    ],
+    "publishedDate": "2024-02-13T23:00:00.000Z",
+    "zineIssue": {
+      "id": "66043749d3fe60317d8b34c0",
+      "issueName": "19",
+      "filename": "edition19_february_2024-19 february.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 2662786,
+      "createdAt": "2024-03-27T15:12:09.007Z",
+      "updatedAt": "2024-03-27T15:12:09.007Z",
+      "url": "editions/edition19_february_2024-19 february.pdf"
+    },
+    "coverImage": {
+      "id": "66043759d3fe60317d8b34c9",
+      "imageName": "19",
+      "filename": "19 february_cover.png",
+      "mimeType": "image/png",
+      "filesize": 1650824,
+      "width": 1433,
+      "height": 1737,
+      "createdAt": "2024-03-27T15:12:25.813Z",
+      "updatedAt": "2024-03-27T15:12:25.813Z",
+      "url": "img/19 february_cover.png"
+    },
+    "content": "In the words of David Bowie, ‘Berlin is the greatest cultural extravaganza that one could imagine.’\nVibrant, crazy, artistic, smart, Berlin is the capital of ‘cool’, a powerful magnet that attracts people from all over the world. It’s a paradise for techies, media gurus, creatives and non-conformists, and a relatively low cost of living means many are able to come here to pursue their dreams.",
+    "status": "published",
+    "createdAt": "2024-03-27T15:12:29.273Z",
+    "updatedAt": "2024-03-27T15:12:29.273Z"
+  },
+  {
+    "id": "65f70d21d3fe60317d8b3149",
+    "title": "#18  | january 2024 | procrastination",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      }
+    ],
+    "publishedDate": "2024-01-22T23:00:00.000Z",
+    "zineIssue": {
+      "id": "65f70d19d3fe60317d8b3141",
+      "issueName": "18",
+      "filename": "edition18_january_2024-18-january-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 866804,
+      "createdAt": "2024-03-17T15:32:41.933Z",
+      "updatedAt": "2024-03-17T15:32:41.933Z",
+      "url": "editions/edition18_january_2024-18-january-1.pdf"
+    },
+    "coverImage": {
+      "id": "65f70c6dd3fe60317d8b310f",
+      "imageName": "18",
+      "filename": "18-january_cover.png",
+      "mimeType": "image/png",
+      "filesize": 42012,
+      "width": 1312,
+      "height": 1647,
+      "createdAt": "2024-03-17T15:29:49.607Z",
+      "updatedAt": "2024-03-17T15:29:49.607Z",
+      "url": "img/18-january_cover.png"
+    },
+    "content": "Sometimes you start something, and then that’s it. Procrastinating is a unfinished work, work left to be done, something on the to-do list. It is a stillness of life. Life in pause mode. Work on pause. Is procrastination a bad thing after all? Sometimes its better to come back to unfinished things when you’re ready.",
+    "status": "published",
+    "createdAt": "2024-03-17T15:32:49.984Z",
+    "updatedAt": "2024-03-17T15:32:49.984Z"
+  },
+  {
+    "id": "658eef1561e43ff9fe313e79",
+    "title": "#17  | december 2023 | quirks, mania and craze",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2023-12-28T23:00:00.000Z",
+    "zineIssue": {
+      "id": "658eeef961e43ff9fe313e67",
+      "issueName": "#17  | december 2023 | quirks, mania and craze",
+      "filename": "edition17_december_2023-17-december-23.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 2547395,
+      "createdAt": "2023-12-29T16:08:25.804Z",
+      "updatedAt": "2023-12-29T16:08:25.804Z",
+      "url": "editions/edition17_december_2023-17-december-23.pdf"
+    },
+    "coverImage": {
+      "id": "658eef0861e43ff9fe313e70",
+      "imageName": "#17  | december 2023 | quirks, mania and craze",
+      "filename": "17-december-23.png",
+      "mimeType": "image/png",
+      "filesize": 776761,
+      "width": 1449,
+      "height": 1731,
+      "createdAt": "2023-12-29T16:08:40.724Z",
+      "updatedAt": "2023-12-29T16:08:40.724Z",
+      "url": "img/17-december-23.png"
+    },
+    "content": "What better month than December to open the door to the realms of quirks, mania and craze. By now, Ms. Mariah Carey A.K.A the Queen of Christmas, will have her festive songs played so many times earning her annual $2.5 million in royalties alone.",
+    "status": "published",
+    "createdAt": "2023-12-29T16:08:53.692Z",
+    "updatedAt": "2023-12-29T16:08:53.692Z"
+  },
+  {
+    "id": "655290b2a0e798e7e4f2a3a9",
+    "title": "#16  | november 2023 | antagonist",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2023-11-12T23:00:00.000Z",
+    "zineIssue": {
+      "id": "6552908ca0e798e7e4f2a397",
+      "issueName": "#16  | november 2023 | antagonist",
+      "filename": "edition16_november_2023-16-november23.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 1478386,
+      "createdAt": "2023-11-13T21:09:32.230Z",
+      "updatedAt": "2023-11-13T21:09:32.230Z",
+      "url": "editions/edition16_november_2023-16-november23.pdf"
+    },
+    "coverImage": {
+      "id": "6552909ba0e798e7e4f2a3a0",
+      "imageName": "#16  | november 2023 | antagonist",
+      "filename": "16-november23_cover.png",
+      "mimeType": "image/png",
+      "filesize": 1192937,
+      "width": 1441,
+      "height": 1725,
+      "createdAt": "2023-11-13T21:09:47.543Z",
+      "updatedAt": "2023-11-13T21:09:47.543Z",
+      "url": "img/16-november23_cover.png"
+    },
+    "content": "As we relinquish the last few days of warm weather, it’s natural to turn to a more retrospective mode. This is why we chose antagonists as this month’s theme.\nWe each have an ongoing story of our life and with it come the antagonists.\nFrom a writer’s perspective, there are four types of antagonists; the villain, the conflict creator, inanimate forces and yourself.",
+    "status": "published",
+    "createdAt": "2023-11-13T21:10:10.215Z",
+    "updatedAt": "2023-11-13T21:10:10.215Z"
+  },
+  {
+    "id": "65327117a0e798e7e4f29d46",
+    "title": "#15  | october 2023 | rituals",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2023-10-19T22:00:00.000Z",
+    "zineIssue": {
+      "id": "65529113a0e798e7e4f2a3ea",
+      "issueName": "15 pdf",
+      "filename": "edition15_october23-15-october23-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 2004730,
+      "createdAt": "2023-11-13T21:11:47.170Z",
+      "updatedAt": "2023-11-13T21:11:47.170Z",
+      "url": "editions/edition15_october23-15-october23-1.pdf"
+    },
+    "coverImage": {
+      "id": "6532710aa0e798e7e4f29d3d",
+      "imageName": "#15  | october 2023 | rituals",
+      "filename": "15-october23_cover.png",
+      "mimeType": "image/png",
+      "filesize": 2680960,
+      "width": 1445,
+      "height": 1724,
+      "createdAt": "2023-10-20T12:22:34.440Z",
+      "updatedAt": "2023-10-20T12:22:34.440Z",
+      "url": "img/15-october23_cover.png"
+    },
+    "content": "The days (and hopes) of a hot kinky Venus in Leo retrograde summer are long over, and we will rest, recover and recuperate into autumn now.\nOctober reminds us to take our time, let go and welcome in the darkness. That darkness starts with Scorpio, and reaches its darkest during Samhain, where the veil separating the physical world and the spirits is at its thinnest and welcomes winter.",
+    "status": "published",
+    "createdAt": "2023-10-20T12:22:47.835Z",
+    "updatedAt": "2023-11-13T21:11:49.405Z"
+  },
+  {
+    "id": "64f634a7772eb99c8dfd3f0a",
+    "title": "#14  | september 2023 | monsoon",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "645145153c89ca7cc6aef639",
+        "name": "Yehudi Villa Echevarría",
+        "email": "yehudilla@gmail.com",
+        "createdAt": "2023-05-02T17:15:02.669Z",
+        "updatedAt": "2023-05-18T18:18:54.356Z"
+      }
+    ],
+    "publishedDate": "2023-09-08T22:00:00.000Z",
+    "zineIssue": {
+      "id": "64f7857c772eb99c8dfd40d9",
+      "issueName": "14 issue",
+      "filename": "edition14_september_2023-14-september2312.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3173511,
+      "createdAt": "2023-09-05T19:46:04.571Z",
+      "updatedAt": "2023-09-05T19:46:04.571Z",
+      "url": "editions/edition14_september_2023-14-september2312.pdf"
+    },
+    "coverImage": {
+      "id": "64f6349f772eb99c8dfd3f01",
+      "imageName": "cover 14",
+      "filename": "14-september23_cover.png",
+      "mimeType": "image/png",
+      "filesize": 680651,
+      "width": 2882,
+      "height": 3452,
+      "createdAt": "2023-09-04T19:48:47.888Z",
+      "updatedAt": "2023-09-04T19:48:47.888Z",
+      "url": "img/14-september23_cover.png"
+    },
+    "content": "This year, August got sunk in the water. The days went by under storms, lightning and rains, as trapped in the rains of a tropical jungle. This year, August came and went like the monsoon.\nIt’s the last night of the month and the air is clear. We sit on a bench at a späti and think about the remains of a soon-by-gone summer. We drink beer and burn small pieces of paper that slowly turn into ashes. It was as full as ever. Sun and vacations and ritual dances. We had, like always, music and good times. We laughed and ran, swam in lakes and slept in the forest. We took our time, slept out of time and when we woke up it was almost gone.",
+    "status": "published",
+    "createdAt": "2023-09-04T19:48:55.775Z",
+    "updatedAt": "2023-09-05T19:46:06.488Z"
+  },
+  {
+    "id": "64c7e7f36c177ed47e171f43",
+    "title": "#13  | july 2023 | dating",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2023-07-30T22:00:00.000Z",
+    "zineIssue": {
+      "id": "64c7e7a36c177ed47e171f31",
+      "issueName": "#13  | july 2023 | dating",
+      "filename": "edition13_july_2023-13-july23.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3546440,
+      "createdAt": "2023-07-31T16:56:04.000Z",
+      "updatedAt": "2023-07-31T16:56:04.000Z",
+      "url": "editions/edition13_july_2023-13-july23.pdf"
+    },
+    "coverImage": {
+      "id": "64c7e7bc6c177ed47e171f3a",
+      "imageName": "#13  | july 2023 | dating",
+      "filename": "13-july23.png",
+      "mimeType": "image/png",
+      "filesize": 1362374,
+      "width": 2894,
+      "height": 3449,
+      "createdAt": "2023-07-31T16:56:28.347Z",
+      "updatedAt": "2023-07-31T16:56:28.347Z",
+      "url": "img/13-july23.png"
+    },
+    "content": "This issue starts with a confession: I do not date since prehistoric times. There it is. I do not date. Dating was never my thing. When I was younger and as a (slightly over-)sensitive person, I used to fall in love quick and crazily with anyone who seemed interesting (and interested). I went from heartbreak to heartbreak with multi-instrumentalist fuckboys, circus artists and, generally, anyone with a cool-looking haircut and a lousy merch t-shirt til one day I found myself destroyed to the point of crying and blowing my nose with my own panties (and yes, if you really need to know, I had wore them before). This is probably one of the reasonswhyI’m,alreadyasanadult, somesortoftheso-called“monkeygirl”swingingthe vines without making lots of effort (which means jumping from one night stand to another, sticking to them like a chewing gum only until something else happens). While this might be tightly related to some dangerously untreated dependency issues, this is not the point. The point is here that I do not date and do not miss it either.",
+    "status": "published",
+    "createdAt": "2023-07-31T16:57:23.052Z",
+    "updatedAt": "2023-07-31T16:57:23.052Z"
+  },
+  {
+    "id": "649465882815f25d1bfe63c2",
+    "title": "#12  | june 2023 | playground",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      }
+    ],
+    "publishedDate": "2023-06-22T22:00:00.000Z",
+    "zineIssue": {
+      "id": "649615352815f25d1bfe65a4",
+      "issueName": "12 pdf",
+      "filename": "edition12_june_2023-12-june23-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 4648358,
+      "createdAt": "2023-06-23T21:57:09.833Z",
+      "updatedAt": "2023-06-23T21:57:09.833Z",
+      "url": "editions/edition12_june_2023-12-june23-1.pdf"
+    },
+    "coverImage": {
+      "id": "649465572815f25d1bfe63b9",
+      "imageName": "#12  | june 2023 | playground",
+      "filename": "12-june23-cover.png",
+      "mimeType": "image/png",
+      "filesize": 1881220,
+      "width": 2895,
+      "height": 3460,
+      "createdAt": "2023-06-22T15:14:31.333Z",
+      "updatedAt": "2023-06-22T15:14:31.333Z",
+      "url": "img/12-june23-cover.png"
+    },
+    "content": "We are proud to announce our special edition of Zine Verschenken in collaboration with 48 Stunden Neukölln. If you are new here, we are a monthly local Berlin zine consisting of FLINTA creators, writers, artists, curators, designers and coders. This has been our passion project for the last 12 months and you may have previously seen some of our zines in the zu verschenken boxes around the city. Our inspiration was to create something that was similar to the black and white zines in Berlin in the 80’s. ",
+    "status": "published",
+    "createdAt": "2023-06-22T15:15:20.759Z",
+    "updatedAt": "2023-06-23T21:57:24.318Z"
+  },
+  {
+    "id": "645228063c89ca7cc6aefe98",
+    "title": "#11 | april 2023 | garden of eden",
+    "artists": [
+      {
+        "id": "645142fa3c89ca7cc6aef5f0",
+        "name": "Anja Banjesevic",
+        "email": "anja.banjesevic@gmail.com",
+        "createdAt": "2023-05-02T17:06:02.960Z",
+        "updatedAt": "2023-05-02T17:06:02.960Z"
+      },
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "64528f8c3c89ca7cc6af0160",
+        "name": "Nadia Cheung",
+        "email": "nadiattcheung@gmail.com",
+        "createdAt": "2023-05-03T16:45:00.961Z",
+        "updatedAt": "2024-07-03T21:55:57.638Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2023-04-02T22:00:00.000Z",
+    "zineIssue": {
+      "id": "64538051f66948ec8675c11c",
+      "issueName": "11 pdf",
+      "filename": "edition11_april_2023-11-april23-2.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3542769,
+      "createdAt": "2023-05-04T09:52:17.793Z",
+      "updatedAt": "2023-05-04T09:52:17.793Z",
+      "url": "editions/edition11_april_2023-11-april23-2.pdf"
+    },
+    "coverImage": {
+      "id": "64538029f66948ec8675c0e7",
+      "imageName": "11 cover",
+      "filename": "11-april23_cover.png",
+      "mimeType": "image/png",
+      "filesize": 398701,
+      "width": 721,
+      "height": 863,
+      "createdAt": "2023-05-04T09:51:37.870Z",
+      "updatedAt": "2023-05-04T09:51:40.327Z",
+      "url": "img/11-april23_cover.png"
+    },
+    "content": "Spring equinox is just behind us, Saturn is in Pisces, and recently I’ve been thinking a lot about ideal moments, or ideal life. I’ve come to the realization that the Eden I’m creating is full of dream-like snippets where I lie in the grass, or on a pebbly beach, in the nude, eating grapes, looking at the sky, feeling the breeze… Or waking up in the morning, listening to some records, going on a bike ride and skinny dipping in a nearby lake. You know, peace. Studio Ghibli vibes. That is the life I crave and the life I strive to lead. ",
+    "status": "published",
+    "createdAt": "2023-05-03T09:23:18.856Z",
+    "updatedAt": "2023-05-04T09:52:19.154Z"
+  },
+  {
+    "id": "645150b83c89ca7cc6aefcc6",
+    "title": "#10 | march 2023 | tea",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "6451434a3c89ca7cc6aef602",
+        "name": "Patricia Nigri",
+        "email": "patricianigri.a@gmail.com",
+        "createdAt": "2023-05-02T17:07:23.170Z",
+        "updatedAt": "2023-05-02T17:07:23.170Z"
+      }
+    ],
+    "publishedDate": "2023-03-02T23:00:00.000Z",
+    "zineIssue": {
+      "id": "6453807cf66948ec8675c143",
+      "issueName": "10 pdf",
+      "filename": "edition10_march_2023-10-march23-2.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3518055,
+      "createdAt": "2023-05-04T09:53:00.898Z",
+      "updatedAt": "2023-05-04T09:53:00.898Z",
+      "url": "editions/edition10_march_2023-10-march23-2.pdf"
+    },
+    "coverImage": {
+      "id": "64538091f66948ec8675c14c",
+      "imageName": "10 cover",
+      "filename": "10-march23_cover.png",
+      "mimeType": "image/png",
+      "filesize": 1751803,
+      "width": 1436,
+      "height": 1718,
+      "createdAt": "2023-05-04T09:53:21.982Z",
+      "updatedAt": "2023-05-04T09:53:21.982Z",
+      "url": "img/10-march23_cover.png"
+    },
+    "content": "Something we hold near and dear to our hearts. I am sure you all have a special memory stimulated by the scent or the warmth a tea can bring. Whether it is a special recipe your grandmother made or the comfort it can bring after a difficult day. I trust you are looking forward to hearing our stories. I was rather late to the tea appreciation club. Growing up in a hot country, it took several winters and many memories to guide me through my journey here in Europe. But I can say with confidence that I have been converted. Now I even seek out teahouses when I travel. Have you ever been to one? If not, I hope this story will entice you to visit one this winter.",
+    "status": "published",
+    "createdAt": "2023-05-02T18:04:40.053Z",
+    "updatedAt": "2023-05-04T09:53:28.226Z"
+  },
+  {
+    "id": "645150573c89ca7cc6aefc2b",
+    "title": "#9 | february 2023 | beginnings",
+    "artists": [
+      {
+        "id": "645142fa3c89ca7cc6aef5f0",
+        "name": "Anja Banjesevic",
+        "email": "anja.banjesevic@gmail.com",
+        "createdAt": "2023-05-02T17:06:02.960Z",
+        "updatedAt": "2023-05-02T17:06:02.960Z"
+      },
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "6451434a3c89ca7cc6aef602",
+        "name": "Patricia Nigri",
+        "email": "patricianigri.a@gmail.com",
+        "createdAt": "2023-05-02T17:07:23.170Z",
+        "updatedAt": "2023-05-02T17:07:23.170Z"
+      }
+    ],
+    "publishedDate": "2023-02-02T23:00:00.000Z",
+    "zineIssue": {
+      "id": "645380c2f66948ec8675c17d",
+      "issueName": "9 pdf",
+      "filename": "edition9_february_2023-9-february23-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3033413,
+      "createdAt": "2023-05-04T09:54:10.048Z",
+      "updatedAt": "2023-05-04T09:54:10.048Z",
+      "url": "editions/edition9_february_2023-9-february23-1.pdf"
+    },
+    "coverImage": {
+      "id": "645380aef66948ec8675c172",
+      "imageName": "9 cover",
+      "filename": "9-february23_cover.png",
+      "mimeType": "image/png",
+      "filesize": 676340,
+      "width": 1442,
+      "height": 1729,
+      "createdAt": "2023-05-04T09:53:50.766Z",
+      "updatedAt": "2023-05-04T09:53:50.766Z",
+      "url": "img/9-february23_cover.png"
+    },
+    "content": "We have so many chances to reset and start again. Each month begins new, along with each week, each day, each hour, right down to each second. And yet, we feel that we must wait until January 1st to take the plunge into new beginnings. How are you all doing on your latest resolutions? Ask yourself internally. And readjust. Check in again next week, next month. The steps themselves are the best part of the journey. The funny thing about goals is that once they are achieved, there is always this moment of quiet realisation that you are never finished, never fully accomplished. There will always be something coming next. A new beginning is something we are experiencing every day. And the path to get there is just as important as the final result. So I hope you are all feeling inspired to start anew any time your goals get away from you.",
+    "status": "published",
+    "createdAt": "2023-05-02T18:03:03.597Z",
+    "updatedAt": "2023-05-04T09:54:11.666Z"
+  },
+  {
+    "id": "64514ff63c89ca7cc6aefbb8",
+    "title": "#8 | january 2023 | winter spirit",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645144493c89ca7cc6aef626",
+        "name": "matallxsxallando",
+        "email": "matallxsxallando@gmail.com",
+        "createdAt": "2023-05-02T17:11:38.465Z",
+        "updatedAt": "2023-05-02T17:11:38.465Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2023-01-02T23:00:00.000Z",
+    "zineIssue": {
+      "id": "645380d6f66948ec8675c1a4",
+      "issueName": "8 pdf",
+      "filename": "edition8_january_2023-8-january23-2.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3049483,
+      "createdAt": "2023-05-04T09:54:30.908Z",
+      "updatedAt": "2023-05-04T09:54:30.908Z",
+      "url": "editions/edition8_january_2023-8-january23-2.pdf"
+    },
+    "coverImage": {
+      "id": "645380eef66948ec8675c1ad",
+      "imageName": "8 cover",
+      "filename": "8-january23_cover.png",
+      "mimeType": "image/png",
+      "filesize": 989728,
+      "width": 1443,
+      "height": 1732,
+      "createdAt": "2023-05-04T09:54:54.577Z",
+      "updatedAt": "2023-05-04T09:54:54.577Z",
+      "url": "img/8-january23_cover.png"
+    },
+    "content": "The spirit of winter is upon us! For some it glitters at the top of a Christmas tree. For others it’s the magic of a swirling blizzard in a snow globe, the whiff of a scented candle, a cosy fireside, a warm Scandinavian ‘hygge’. In our imagination, it may take the ethereal form of a ghost of our past, present and future - the hopes and fears of all our years rolled into one; or that of a starry-eyed snow queen clad in frost-fringed evergreen and a holly berry crown, clutching a lucky sprig of mistletoe. Maybe it’s a jolly, rosy-cheeked dwarf in a fur-trimmed red suit and Nordic socks and scarf with a bulging sack on his back; or again, a sugar plum fairy bringing us sweetness, spice and all things nice. Perhaps it’s the advent of a snow child on your doorstep, a wish come true, an unexpected blessing, representing the fragility of the season, or an everyman embodying our precarious humanity...",
+    "status": "published",
+    "createdAt": "2023-05-02T18:01:26.147Z",
+    "updatedAt": "2023-05-04T09:54:56.276Z"
+  },
+  {
+    "id": "64514f543c89ca7cc6aefae1",
+    "title": "#7 | december 2022 | contemporary witches",
+    "artists": [
+      {
+        "id": "645142fa3c89ca7cc6aef5f0",
+        "name": "Anja Banjesevic",
+        "email": "anja.banjesevic@gmail.com",
+        "createdAt": "2023-05-02T17:06:02.960Z",
+        "updatedAt": "2023-05-02T17:06:02.960Z"
+      },
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2022-12-02T23:00:00.000Z",
+    "zineIssue": {
+      "id": "64538139f66948ec8675c1ed",
+      "issueName": "7 pdf",
+      "filename": "edition7_december_2022-7-december22-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 4404880,
+      "createdAt": "2023-05-04T09:56:09.077Z",
+      "updatedAt": "2023-05-04T09:56:09.077Z",
+      "url": "editions/edition7_december_2022-7-december22-1.pdf"
+    },
+    "coverImage": {
+      "id": "64538126f66948ec8675c1e2",
+      "imageName": "7 cover",
+      "filename": "7-december22_cover.png",
+      "mimeType": "image/png",
+      "filesize": 1620114,
+      "width": 1446,
+      "height": 1742,
+      "createdAt": "2023-05-04T09:55:50.582Z",
+      "updatedAt": "2023-05-04T09:55:50.582Z",
+      "url": "img/7-december22_cover.png"
+    },
+    "content": "As the 21st century continues to unfold, we are faced with a multitude of challenges that threaten to overwhelm us: political and social turmoil, disconnection from nature, injustice, and inequality, struggles with mental health, and the devastating impacts of war, climate change, and corporate greed. In the face of all these challenges, one thing has become increasingly clear: we need witches now more than ever.",
+    "status": "published",
+    "createdAt": "2023-05-02T17:58:44.067Z",
+    "updatedAt": "2023-05-04T09:56:12.882Z"
+  },
+  {
+    "id": "64514ec63c89ca7cc6aefa53",
+    "title": "#6 | november 2022 | eyes",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "645145153c89ca7cc6aef639",
+        "name": "Yehudi Villa Echevarría",
+        "email": "yehudilla@gmail.com",
+        "createdAt": "2023-05-02T17:15:02.669Z",
+        "updatedAt": "2023-05-18T18:18:54.356Z"
+      }
+    ],
+    "publishedDate": "2022-11-02T23:00:00.000Z",
+    "zineIssue": {
+      "id": "64538155f66948ec8675c213",
+      "issueName": "6 pdf",
+      "filename": "edition6_november_2022-6-november22-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 4635676,
+      "createdAt": "2023-05-04T09:56:37.496Z",
+      "updatedAt": "2023-05-04T09:56:37.496Z",
+      "url": "editions/edition6_november_2022-6-november22-1.pdf"
+    },
+    "coverImage": {
+      "id": "64538164f66948ec8675c21c",
+      "imageName": "6 cover",
+      "filename": "6-november22_cover.png",
+      "mimeType": "image/png",
+      "filesize": 663312,
+      "width": 1446,
+      "height": 1732,
+      "createdAt": "2023-05-04T09:56:53.065Z",
+      "updatedAt": "2023-05-04T09:56:53.065Z",
+      "url": "img/6-november22_cover.png"
+    },
+    "content": "Beyond its physical meaning, an eye is the door through which the world enters our mind. The first material gate to perception. And if perception is a two way road, are we able to change the meaning of the world through our own eyes? How does the world change from eye to eye? Would the colors look the same if my eyes were green? Could we still watch circles if our eyes were square? Eyes are not interchangeable. Nor are they replaceable. Individual perception is an illusionist’s circus trick, as finding your own shape in the mirror is not the same as watching from outside. But may a deeper truth lie in the sum of the different parts? What is common and what sets us apart may be a matter of expression, of understanding, of processing, or plainly different realities.",
+    "status": "published",
+    "createdAt": "2023-05-02T17:56:22.445Z",
+    "updatedAt": "2023-05-04T09:57:10.062Z"
+  },
+  {
+    "id": "64514e2d3c89ca7cc6aef9d4",
+    "title": "#5 | october 2022 | nightfall",
+    "artists": [
+      {
+        "id": "645142fa3c89ca7cc6aef5f0",
+        "name": "Anja Banjesevic",
+        "email": "anja.banjesevic@gmail.com",
+        "createdAt": "2023-05-02T17:06:02.960Z",
+        "updatedAt": "2023-05-02T17:06:02.960Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "645145153c89ca7cc6aef639",
+        "name": "Yehudi Villa Echevarría",
+        "email": "yehudilla@gmail.com",
+        "createdAt": "2023-05-02T17:15:02.669Z",
+        "updatedAt": "2023-05-18T18:18:54.356Z"
+      }
+    ],
+    "publishedDate": "2022-10-02T22:00:00.000Z",
+    "zineIssue": {
+      "id": "645381b6f66948ec8675c24d",
+      "issueName": "5 pdf",
+      "filename": "edition5_october_2022-5-october22-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 2443350,
+      "createdAt": "2023-05-04T09:58:14.643Z",
+      "updatedAt": "2023-05-04T09:58:14.643Z",
+      "url": "editions/edition5_october_2022-5-october22-1.pdf"
+    },
+    "coverImage": {
+      "id": "645381a7f66948ec8675c242",
+      "imageName": "5 cover",
+      "filename": "5-october22_cover.png",
+      "mimeType": "image/png",
+      "filesize": 1317336,
+      "width": 1439,
+      "height": 1727,
+      "createdAt": "2023-05-04T09:57:59.583Z",
+      "updatedAt": "2023-05-04T09:57:59.583Z",
+      "url": "img/5-october22_cover.png"
+    },
+    "content": "Is anyone else feeling the shock of the sudden spiral into winter we have been experiencing? In September? Don’t get me wrong, I crave the season changes. From the moment when I can shed my winter coat for the first time in spring, to the first time I dare to jump into the icy lake at the (alleged) beginning of summer, to those cosy rainy months, holed up with a cup of tea, revisiting the year in retrospect. Regardless of how we are feeling, ready or not, the new season has definitely made its impact on our beloved city and with the new month, comes our newest theme, Nightfall. And all that it brings, the good and the bad.",
+    "status": "published",
+    "createdAt": "2023-05-02T17:53:49.427Z",
+    "updatedAt": "2023-05-04T09:58:21.193Z"
+  },
+  {
+    "id": "64514c1f3c89ca7cc6aef959",
+    "title": "#4 | september 2022 | tongue",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "645145153c89ca7cc6aef639",
+        "name": "Yehudi Villa Echevarría",
+        "email": "yehudilla@gmail.com",
+        "createdAt": "2023-05-02T17:15:02.669Z",
+        "updatedAt": "2023-05-18T18:18:54.356Z"
+      }
+    ],
+    "publishedDate": "2022-09-02T22:00:00.000Z",
+    "zineIssue": {
+      "id": "645381cdf66948ec8675c273",
+      "issueName": "4 pdf",
+      "filename": "edition4_september_2022-4-september22-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 4041452,
+      "createdAt": "2023-05-04T09:58:37.713Z",
+      "updatedAt": "2023-05-04T09:58:37.713Z",
+      "url": "editions/edition4_september_2022-4-september22-1.pdf"
+    },
+    "coverImage": {
+      "id": "645381e3f66948ec8675c27c",
+      "imageName": "4 cover",
+      "filename": "4-september22_cover.png",
+      "mimeType": "image/png",
+      "filesize": 2071510,
+      "width": 1446,
+      "height": 1718,
+      "createdAt": "2023-05-04T09:58:59.094Z",
+      "updatedAt": "2023-05-04T09:58:59.094Z",
+      "url": "img/4-september22_cover.png"
+    },
+    "content": "Could there be a sci-fi story where tongues will be our newest form of identification? Each person’s tongue is as individual as their fingerprint, so this really could be a possibility. Or could it lead us to the rock and roll scene?",
+    "status": "published",
+    "createdAt": "2023-05-02T17:45:03.981Z",
+    "updatedAt": "2023-05-04T09:59:02.215Z"
+  },
+  {
+    "id": "64514aee3c89ca7cc6aef8f3",
+    "title": "#3 | august 2022 | planets",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      },
+      {
+        "id": "645145153c89ca7cc6aef639",
+        "name": "Yehudi Villa Echevarría",
+        "email": "yehudilla@gmail.com",
+        "createdAt": "2023-05-02T17:15:02.669Z",
+        "updatedAt": "2023-05-18T18:18:54.356Z"
+      }
+    ],
+    "publishedDate": "2022-08-02T22:00:00.000Z",
+    "zineIssue": {
+      "id": "6453821df66948ec8675c2ad",
+      "issueName": "3 pdf",
+      "filename": "edition3_august_2022-3-august22-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3606652,
+      "createdAt": "2023-05-04T09:59:57.781Z",
+      "updatedAt": "2023-05-04T09:59:57.781Z",
+      "url": "editions/edition3_august_2022-3-august22-1.pdf"
+    },
+    "coverImage": {
+      "id": "64538207f66948ec8675c2a2",
+      "imageName": "3 cover",
+      "filename": "3_august22_cover.png",
+      "mimeType": "image/png",
+      "filesize": 1672146,
+      "width": 1445,
+      "height": 1726,
+      "createdAt": "2023-05-04T09:59:35.677Z",
+      "updatedAt": "2023-05-04T09:59:35.677Z",
+      "url": "img/3_august22_cover.png"
+    },
+    "content": "Throughout the centuries our ancestors have looked at the sky and wonder what the universe hides from us. Since the first sumerian looked at the sky at night and discovered the closest planets - Mercury, Mars, Venus, Jupiter and Saturn - human beings have used them to create mythologies that allow us dealing with the darkness of the universe. From that moment on, each planet has been a ruler, a godly representation of one side of existence - communication, war, beauty, justice, death.",
+    "status": "published",
+    "createdAt": "2023-05-02T17:39:58.418Z",
+    "updatedAt": "2023-05-04T09:59:59.145Z"
+  },
+  {
+    "id": "645149793c89ca7cc6aef860",
+    "title": "#2 | july 2022 | eggs",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645142c83c89ca7cc6aef5de",
+        "name": "Karen Foster",
+        "email": "kjfoster60@yahoo.com",
+        "createdAt": "2023-05-02T17:05:12.877Z",
+        "updatedAt": "2023-05-02T17:05:12.877Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2022-07-02T22:00:00.000Z",
+    "zineIssue": {
+      "id": "6453822df66948ec8675c2d3",
+      "issueName": "2 pdf",
+      "filename": "edition2_july_2022-2-july22-1.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 3220495,
+      "createdAt": "2023-05-04T10:00:13.765Z",
+      "updatedAt": "2023-05-04T10:00:13.765Z",
+      "url": "editions/edition2_july_2022-2-july22-1.pdf"
+    },
+    "coverImage": {
+      "id": "6453823ef66948ec8675c2dc",
+      "imageName": "2 cover",
+      "filename": "2_july22_cover.png",
+      "mimeType": "image/png",
+      "filesize": 97693,
+      "width": 967,
+      "height": 1153,
+      "createdAt": "2023-05-04T10:00:30.581Z",
+      "updatedAt": "2023-05-04T10:00:30.581Z",
+      "url": "img/2_july22_cover.png"
+    },
+    "content": "Spring is certainly a spiritual time and with it comes our theme for this edition, in the form of an egg. Seemingly humble at first, the egg has become one of the gatekeepers of present-day and historical traditions.",
+    "status": "published",
+    "createdAt": "2023-05-02T17:33:45.339Z",
+    "updatedAt": "2023-05-04T10:00:43.945Z"
+  },
+  {
+    "id": "645148cb3c89ca7cc6aef7da",
+    "title": "#1 | june 2022 | zu verschenken",
+    "artists": [
+      {
+        "id": "644d503bcba5075932eb142f",
+        "name": "Bianca Cheung",
+        "email": "biancacheung1@hotmail.com",
+        "createdAt": "2023-04-29T17:13:32.066Z",
+        "updatedAt": "2026-08-19T00:02:08.537Z"
+      },
+      {
+        "id": "645143b23c89ca7cc6aef614",
+        "name": "Elena Marcos",
+        "email": "elena.marcos1@hotmail.com",
+        "createdAt": "2023-05-02T17:09:06.667Z",
+        "updatedAt": "2023-05-02T17:09:06.667Z"
+      },
+      {
+        "id": "645134613c89ca7cc6aef575",
+        "name": "Erin Johnson",
+        "email": "e87johnsonson@gmail.com",
+        "createdAt": "2023-05-02T16:03:46.063Z",
+        "updatedAt": "2023-07-08T08:14:08.929Z"
+      },
+      {
+        "id": "645145bb3c89ca7cc6aef64b",
+        "name": "Julia Beresikowa",
+        "email": "juliaberesikowa@gmail.com",
+        "createdAt": "2023-05-02T17:17:48.170Z",
+        "updatedAt": "2023-05-02T17:17:48.170Z"
+      },
+      {
+        "id": "645142783c89ca7cc6aef5cc",
+        "name": "Luisa Estrada-Mallarino",
+        "email": "estradam.luisa@gmail.com",
+        "createdAt": "2023-05-02T17:03:53.074Z",
+        "updatedAt": "2023-05-02T21:33:27.789Z"
+      },
+      {
+        "id": "645141d53c89ca7cc6aef5ba",
+        "name": "NINANIÑA",
+        "email": "andreeacrisnina@gmail.com",
+        "createdAt": "2023-05-02T17:01:10.067Z",
+        "updatedAt": "2023-05-02T17:01:10.067Z"
+      }
+    ],
+    "publishedDate": "2022-06-02T22:00:00.000Z",
+    "zineIssue": {
+      "id": "64f786de772eb99c8dfd4141",
+      "issueName": "1 pdf ",
+      "filename": "edition1_june_2022-1-june22 2.pdf",
+      "mimeType": "application/pdf",
+      "filesize": 1823894,
+      "createdAt": "2023-09-05T19:51:58.686Z",
+      "updatedAt": "2023-09-05T19:51:58.686Z",
+      "url": "editions/edition1_june_2022-1-june22 2.pdf"
+    },
+    "coverImage": {
+      "id": "6453825ff66948ec8675c305",
+      "imageName": "1 cover",
+      "filename": "1_june22_cover 1.png",
+      "mimeType": "image/png",
+      "filesize": 1015894,
+      "width": 964,
+      "height": 1153,
+      "createdAt": "2023-05-04T10:01:03.886Z",
+      "updatedAt": "2023-05-04T10:01:03.886Z",
+      "url": "img/1_june22_cover 1.png"
+    },
+    "content": "Have you ever gotten something for free? Maybe you had no choice because you were in between jobs and so broke that you needed to find an activity to liven up the day. Perhaps it was luck that took you on a journey.",
+    "status": "published",
+    "createdAt": "2023-05-02T17:30:51.820Z",
+    "updatedAt": "2023-09-05T19:52:00.065Z"
+  }
+]
